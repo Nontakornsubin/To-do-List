@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Kanit', sans-serif;
+}
+
+.app-wrapper {
+  min-height: 100vh;
+  overflow-y: auto;
+  /* ใส่ชื่อไฟล์ภาพ/GIF ของคุณตรงนี้ */
+  /* background-image: url('../assets/images.jpg'); */
+  background-image: url('./anime.gif');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+.title-bar {
+  -webkit-app-region: drag;
+  height: 30px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 5px 10px;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.title-bar button {
+  -webkit-app-region: no-drag;
+  background: none;
+  border: none;
+  color: white;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.mascot-zone {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* รูปร่างมาสคอตที่แก้แล้ว */
+.mascot-img {
+  width: 100px;
+  height: auto; 
+  image-rendering: pixelated; 
+  filter: drop-shadow(0 0 10px rgba(189, 0, 255, 0.8));
+}
+
+.todo-zone {
+  background: rgba(228, 115, 245, 0.319);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #b72af4;
+  border-radius: 5px;
+}
+
+.input-group button {
+  padding: 8px 15px;
+  background: #bd00ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-list li {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ff00b3;
+}
+
+.todo-list li button {
+  color: #ffffff;
+  background-color: #be48f5db;
+  margin-left: 5px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
